@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Question Paper Studio</title>
+<link rel="stylesheet" href="studio.css">
+<body>
+<aside>
+  <div class="brand"><span>✳</span> Paper Studio</div>
+  <label class="subject">Subject<select id="subject"></select></label>
+  <button id="new" class="secondary">＋ Create subject</button>
+  <nav aria-label="Workspace">
+    <button data-page="builder" aria-current="page">Paper builder</button>
+    <button data-page="sources">Source library</button>
+    <button data-page="bank">Question bank <span id="bank-count"></span></button>
+  </nav>
+</aside>
+<main>
+  <header><p id="subject-name" class="eyebrow"></p><h1 id="heading">Paper builder</h1><p id="subtitle">Set your exam format, then review questions drafted from your sources.</p></header>
+  <div id="screen"></div>
+</main>
+<dialog id="subject-dialog"><form id="subject-form"><h2>Create subject</h2><label>Subject name<input name="name" required maxlength="80"></label><div class="actions"><button type="button" id="cancel" class="secondary">Cancel</button><button>Create subject</button></div></form></dialog>
+<script src="jspdf.umd.min.js"></script>
+<script src="studio.js" type="module"></script>
+</body></html>
